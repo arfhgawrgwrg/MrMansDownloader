@@ -55,7 +55,7 @@ That's it. No installer, no Python needed.
 - **SoundCloud** artist pages grab every track. **YouTube** music channels can be detected and saved as MP3.
 - **Instagram and TikTok** go through gallery-dl, so whole carousels (photos and videos) come down in one go.
 - Video presets (best MP4 / MKV / any, 1080p, 720p, 480p), **audio only** in mp3, m4a, opus or flac at the quality you pick, subtitles, full playlists.
-- Files are sorted into `MrManDownloads / SoundCloud | Instagram | YouTube | Other`, one folder per artist.
+- Files are sorted into `MrManDownloads / SoundCloud | Instagram | YouTube | Other`, one folder per downloaded item.
 - Optional archive skips anything a playlist or channel already gave you.
 - Live speed, ETA and a "tracks left" counter.
 - Recent Downloads list with open, show in folder and remove.
