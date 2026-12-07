@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.png" width="112" alt="mr man's downloader icon">
+<img src="docs/downloader.ico" width="112" alt="mr man's downloader icon">
 
 # Mr Man's Downloader
 
