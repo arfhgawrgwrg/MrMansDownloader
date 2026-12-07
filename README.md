@@ -12,13 +12,13 @@ with a converter, tag editor, cover-art extractor, duplicate finder and deleted-
 [![Qt](https://img.shields.io/badge/UI-PySide6%20%2F%20Qt%206-7dd3fc?style=for-the-badge&labelColor=0c1224)](https://doc.qt.io/qtforpython-6/)
 [![Version](https://img.shields.io/badge/version-1.1.1-ff3fd0?style=for-the-badge&labelColor=0c1224)](../../releases)
 
-[Download](#download) &nbsp;&middot;&nbsp; [Features](#features) &nbsp;&middot;&nbsp; [Screenshots](#screenshots) &nbsp;&middot;&nbsp; [FAQ](#faq) &nbsp;&middot;&nbsp; [Disclaimer](#disclaimer)
+[Download](#download) &nbsp;&middot;&nbsp; [Features](#features) &nbsp;&middot;&nbsp; [Themes](#themes) &nbsp;&middot;&nbsp; [FAQ](#faq) &nbsp;&middot;&nbsp; [Disclaimer](#disclaimer)
 
 <br>
 
-<img src="docs/screenshots/hero.png" alt="The Downloader tab in the Frost Pop Night and Frost Pop Day themes" width="100%">
+<img src="docs/screenshots/hero.png" alt="The Downloader tab in the dark and light themes" width="100%">
 
-<sub>Frost Pop Night (left) and Frost Pop Day (right)</sub>
+<sub>Dark theme (left) and light theme (right)</sub>
 
 </div>
 
@@ -100,7 +100,7 @@ That's it. No installer, no Python needed.
 
 | | |
 |---|---|
-| **Themes** | Frost Pop Night and Frost Pop Day (candy-sticker cards, a halftone dot background, glossy buttons, a magenta-to-lime progress bar), plus all the older themes. Text colors are adjusted to stay readable on any theme. |
+| **Themes** | A whole list of dark and light themes to pick from in Settings (candy-sticker cards, a halftone dot background, glossy buttons, a magenta-to-lime progress bar). Text colors are adjusted to stay readable on any theme. |
 | **Look & performance** | Animation level (Full, Reduced, Off) that starts out matching Windows' own *Animation effects* setting, animation speed, switches for each effect, dot strength, corner roundness and text size, plus one-click *Best look*, *Balanced* and *Best performance* presets. Changes preview live; Cancel puts everything back. |
 | **Ten languages** | English, Español, Français, Deutsch, Português, Italiano, Русский, 日本語, 中文 (简体), 한국어. |
 | **Cookies** | Use the cookies from your browser (pick it from a searchable list, optional profile) or a `cookies.txt` file, for sites that need you to be logged in. |
@@ -109,48 +109,48 @@ That's it. No installer, no Python needed.
 
 <br>
 
-## Screenshots
+## Themes
 
 <table>
 <tr>
-<th width="50%">Frost Pop Night</th>
-<th width="50%">Frost Pop Day</th>
+<th width="50%">Dark</th>
+<th width="50%">Light</th>
 </tr>
 <tr>
-<td><img src="docs/screenshots/dark_downloader.png" alt="Downloader, Night theme"></td>
-<td><img src="docs/screenshots/light_downloader.png" alt="Downloader, Day theme"></td>
+<td><img src="docs/screenshots/dark_downloader.png" alt="Downloader, dark theme"></td>
+<td><img src="docs/screenshots/light_downloader.png" alt="Downloader, light theme"></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/dark_recent.png" alt="Recent Downloads, Night theme"></td>
-<td><img src="docs/screenshots/light_recent.png" alt="Recent Downloads, Day theme"></td>
+<td><img src="docs/screenshots/dark_recent.png" alt="Recent Downloads, dark theme"></td>
+<td><img src="docs/screenshots/light_recent.png" alt="Recent Downloads, light theme"></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/dark_tag_editor.png" alt="Tag Editor, Night theme"></td>
-<td><img src="docs/screenshots/light_tag_editor.png" alt="Tag Editor, Day theme"></td>
+<td><img src="docs/screenshots/dark_tag_editor.png" alt="Tag Editor, dark theme"></td>
+<td><img src="docs/screenshots/light_tag_editor.png" alt="Tag Editor, light theme"></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/dark_converter.png" alt="Converter, Night theme"></td>
-<td><img src="docs/screenshots/light_converter.png" alt="Converter, Day theme"></td>
+<td><img src="docs/screenshots/dark_converter.png" alt="Converter, dark theme"></td>
+<td><img src="docs/screenshots/light_converter.png" alt="Converter, light theme"></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/dark_image_extractor.png" alt="Image Extractor, Night theme"></td>
-<td><img src="docs/screenshots/light_image_extractor.png" alt="Image Extractor, Day theme"></td>
+<td><img src="docs/screenshots/dark_image_extractor.png" alt="Image Extractor, dark theme"></td>
+<td><img src="docs/screenshots/light_image_extractor.png" alt="Image Extractor, light theme"></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/dark_details.png" alt="Details, Night theme"></td>
-<td><img src="docs/screenshots/light_details.png" alt="Details, Day theme"></td>
+<td><img src="docs/screenshots/dark_details.png" alt="Details, dark theme"></td>
+<td><img src="docs/screenshots/light_details.png" alt="Details, light theme"></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/dark_duplicate_finder.png" alt="Duplicate Finder, Night theme"></td>
-<td><img src="docs/screenshots/light_duplicate_finder.png" alt="Duplicate Finder, Day theme"></td>
+<td><img src="docs/screenshots/dark_duplicate_finder.png" alt="Duplicate Finder, dark theme"></td>
+<td><img src="docs/screenshots/light_duplicate_finder.png" alt="Duplicate Finder, light theme"></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/dark_deleted_finder.png" alt="Deleted Finder, Night theme"></td>
-<td><img src="docs/screenshots/light_deleted_finder.png" alt="Deleted Finder, Day theme"></td>
+<td><img src="docs/screenshots/dark_deleted_finder.png" alt="Deleted Finder, dark theme"></td>
+<td><img src="docs/screenshots/light_deleted_finder.png" alt="Deleted Finder, light theme"></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/dark_tool_launcher.png" alt="Tool Launcher, Night theme"></td>
-<td><img src="docs/screenshots/light_tool_launcher.png" alt="Tool Launcher, Day theme"></td>
+<td><img src="docs/screenshots/dark_tool_launcher.png" alt="Tool Launcher, dark theme"></td>
+<td><img src="docs/screenshots/light_tool_launcher.png" alt="Tool Launcher, light theme"></td>
 </tr>
 </table>
 
