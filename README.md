@@ -10,7 +10,7 @@ with a converter, tag editor, cover-art extractor, duplicate finder and deleted-
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-ff3fd0?style=for-the-badge&labelColor=0c1224)](#download)
 [![Python](https://img.shields.io/badge/python-3.10%2B-b6f000?style=for-the-badge&labelColor=0c1224)](#download)
 [![Qt](https://img.shields.io/badge/UI-PySide6%20%2F%20Qt%206-7dd3fc?style=for-the-badge&labelColor=0c1224)](https://doc.qt.io/qtforpython-6/)
-[![Version](https://img.shields.io/badge/version-1.1.0-ff3fd0?style=for-the-badge&labelColor=0c1224)](../../releases)
+[![Version](https://img.shields.io/badge/version-1.1.1-ff3fd0?style=for-the-badge&labelColor=0c1224)](../../releases)
 
 [Download](#download) &nbsp;&middot;&nbsp; [Features](#features) &nbsp;&middot;&nbsp; [Screenshots](#screenshots) &nbsp;&middot;&nbsp; [FAQ](#faq) &nbsp;&middot;&nbsp; [Disclaimer](#disclaimer)
 
