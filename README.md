@@ -4,6 +4,8 @@
 
 # Mr Man's Downloader
 
+**THE SOURCE.ZIP WILL NOT BE UPDATED, YOU MUST DOWNLOAD THE EXE AND PUT IT IN IT'S OWN SEPARATE FOLDER FOR IT TO WORK**
+
 **Paste a link, get the file.** A desktop downloader for SoundCloud, YouTube, TikTok and Instagram,
 with a converter, tag editor, cover-art extractor, duplicate finder and deleted-track finder built in.
 
