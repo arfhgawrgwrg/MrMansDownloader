@@ -9,7 +9,7 @@
 **ANY BUGS/SUGGESTIONS SHOULD BE POSTED INSIDE OF THE DISCORD: https://discord.gg/x6PMJamHfY**
 
 
-**Paste a link, get the file.** A desktop downloader for SoundCloud, YouTube, TikTok and Instagram,
+A desktop downloader for SoundCloud, YouTube, TikTok and Instagram,
 with a converter, tag editor, cover-art extractor, duplicate finder and deleted-track finder built in.
 
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-ff3fd0?style=for-the-badge&labelColor=0c1224)](#download)
